@@ -409,7 +409,7 @@ function paintIcon(s: Surface, x: number, y: number, w: number, h: number, kind:
     wedge(150, 34, 178, 62, 148, 66, RED);
     wedge(96, 108, 128, 84, 84, 92, [110, 110, 110]);
     wedge(84, 128, 116, 104, 72, 112, [110, 110, 110]);
-    line(20, 160, 60, 140, WHITE, 4);
+    line(20, 160, 60, 140, GREY, 4);
     ball(176, 44, 8, GOLD);
   } else if (kind === 'burst') {
     box(s, X(0), Y(164), Wd(200), Ht(36), [190, 160, 110]);
